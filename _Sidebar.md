@@ -1,1 +1,1 @@
-[[Air-Fluid.md|AirFluid]]
+[[Air-Fluid|AirFluid]]
